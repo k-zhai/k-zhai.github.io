@@ -1,225 +1,234 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kevin Zhai | Ph.D. Researcher</title>
-    <style>
-        /* CSS: The Styling */
-        :root {
-            --primary-color: #2c3e50;
-            --accent-color: #3498db;
-            --success-color: #27ae60; /* Green for Acceptance */
-            --text-color: #333;
-            --bg-color: #fff;
-            --gray: #666;
-        }
-
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            line-height: 1.6;
-            color: var(--text-color);
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 20px;
-        }
-
-        /* Header & Nav */
-        header {
-            margin-bottom: 40px;
-            border-bottom: 1px solid #eee;
-            padding-bottom: 20px;
-        }
-
-        h1 {
-            font-size: 2.5rem;
-            margin-bottom: 5px;
-            color: var(--primary-color);
-        }
-
-        .subtitle {
-            font-size: 1.2rem;
-            color: var(--gray);
-            margin-bottom: 15px;
-        }
-
-        .links a {
-            margin-right: 15px;
-            color: var(--accent-color);
-            text-decoration: none;
-            font-weight: 500;
-        }
-
-        .links a:hover { text-decoration: underline; }
-
-        /* Sections */
-        section { margin-bottom: 50px; }
-        
-        h2 {
-            font-size: 1.5rem;
-            border-bottom: 2px solid #eee;
-            padding-bottom: 10px;
-            margin-bottom: 20px;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            font-size: 0.9rem;
-            color: var(--gray);
-        }
-
-        /* Publications */
-        .paper { margin-bottom: 30px; }
-        .paper-title { font-weight: bold; font-size: 1.05rem; display: block; color: var(--primary-color); }
-        .authors { color: var(--gray); font-size: 0.95rem; margin-bottom: 2px; }
-        .venue { font-style: italic; color: var(--gray); font-size: 0.95rem; }
-        
-        /* New Style for Descriptions */
-        .paper-desc {
-            font-size: 0.95rem;
-            color: #444;
-            margin-top: 4px;
-            margin-bottom: 4px;
-            line-height: 1.5;
-        }
-
-        /* Acceptance Pop */
-        .venue.accepted {
-            color: var(--success-color);
-            font-weight: 800;
-            font-style: normal;
-        }
-
-        /* Experience */
-        .job { margin-bottom: 20px; }
-        .job-header { display: flex; justify-content: space-between; align-items: baseline; }
-        .job-title { font-weight: bold; }
-        .job-date { color: var(--gray); font-size: 0.9rem; }
-        .job-desc { margin-top: 5px; font-size: 0.95rem; }
-
-        /* Mobile Adjustments */
-        @media (max-width: 600px) {
-            .job-header { flex-direction: column; }
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kevin Zhai, Ph.D. student at UCF working on vision-language models, parallel generation, and inference-time alignment.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="canonical" href="https://k-zhai.github.io/">
+  <title>Kevin Zhai | Vision-Language &amp; Generative Models</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --heading: #2c3e50;
+      --link: #2367a6;
+      --venue: #1b6c40;
+      --text: #30343a;
+      --muted: #5c626a;
+      --line: #e2e6ea;
+    }
+    * { box-sizing: border-box; }
+    html { font-size: 16px; scroll-padding-top: 1.5rem; }
+    body {
+      margin: 0;
+      background: #fff;
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+    }
+    .container { max-width: 52rem; margin: 0 auto; padding: 2.5rem 1.5rem; }
+    a { color: var(--link); text-underline-offset: 0.18em; }
+    a:hover { text-decoration-thickness: 2px; }
+    a:focus-visible, summary:focus-visible {
+      outline: 3px solid var(--link);
+      outline-offset: 4px;
+      border-radius: 2px;
+    }
+    .skip-link { position: absolute; left: 1rem; top: -6rem; background: white; padding: 0.5rem; }
+    .skip-link:focus { top: 0.5rem; }
+    header { padding-bottom: 1.75rem; border-bottom: 1px solid var(--line); margin-bottom: 2.5rem; }
+    h1 { margin: 0 0 0.25rem; color: var(--heading); font-size: 2.5rem; line-height: 1.2; letter-spacing: -0.025em; }
+    .subtitle { margin: 0.5rem 0 1.25rem; font-size: 1.125rem; color: var(--muted); }
+    .links { display: flex; flex-wrap: wrap; gap: 0.5rem 1.4rem; }
+    .links a { font-weight: 500; }
+    main > section { margin-bottom: 3rem; }
+    h2 { margin: 0 0 1.5rem; padding-bottom: 0.6rem; border-bottom: 1px solid var(--line); color: var(--heading); font-size: 1.25rem; line-height: 1.35; }
+    p { margin: 0 0 1rem; }
+    .paper { margin-bottom: 2rem; }
+    .paper:last-child { margin-bottom: 0; }
+    .paper-title { margin: 0 0 0.35rem; font-size: 1.0625rem; line-height: 1.45; font-weight: 650; color: var(--heading); }
+    .authors { margin: 0 0 0.3rem; color: var(--muted); font-size: 0.9375rem; line-height: 1.6; }
+    .authors strong { color: var(--text); font-weight: 650; }
+    .venue { margin: 0 0 0.55rem; color: var(--muted); font-size: 0.9375rem; }
+    .venue.published { color: var(--venue); font-weight: 650; }
+    .paper-desc { margin-bottom: 0.6rem; }
+    .paper .links { font-size: 0.9375rem; }
+    .contribution-note { color: var(--muted); font-size: 0.875rem; margin-top: -0.7rem; margin-bottom: 1.75rem; }
+    details { margin-top: 2rem; padding-top: 1.25rem; border-top: 1px solid var(--line); }
+    summary { cursor: pointer; color: var(--heading); font-weight: 600; }
+    details[open] > summary { margin-bottom: 1.5rem; }
+    .job { margin-bottom: 1.75rem; }
+    .job:last-child { margin-bottom: 0; }
+    .job-header { display: flex; justify-content: space-between; gap: 0.4rem 1.5rem; align-items: baseline; }
+    .job-title { margin: 0; color: var(--heading); font-size: 1rem; font-weight: 650; }
+    .job-date { margin: 0; color: var(--muted); font-size: 0.9375rem; white-space: nowrap; }
+    .job-org { margin: 0.15rem 0 0.4rem; color: var(--muted); }
+    .job-desc { margin: 0; }
+    footer { border-top: 1px solid var(--line); padding-top: 1.25rem; color: var(--muted); font-size: 0.875rem; }
+    footer p { margin-bottom: 0; }
+    @media (max-width: 600px) {
+      .container { padding: 1.75rem 1.25rem; }
+      h1 { font-size: 2.1rem; }
+      .subtitle { font-size: 1.0625rem; }
+      .job-header { flex-direction: column; gap: 0.1rem; }
+      .job-date { white-space: normal; }
+    }
+    @media print {
+      .container { max-width: none; padding: 0; }
+      .skip-link { display: none; }
+      .paper, .job { break-inside: avoid; }
+      a { color: inherit; }
+    }
+  </style>
 </head>
 <body>
-
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="container">
     <header>
-        <h1>Kevin Zhai</h1>
-        <div class="subtitle">Ph.D. Researcher in Computer Vision & Generative AI</div>
-        <div class="links">
-            <a href="mailto:kevin.zhai@ucf.edu">Email</a>
-            <a href="https://github.com/k-zhai">GitHub</a>
-            <a href="https://scholar.google.com/citations?user=ZJ2aewcAAAAJ&hl=en">Google Scholar</a> 
-            <a href="./resume.pdf">Curriculum Vitae (PDF)</a>
-        </div>
+      <h1>Kevin Zhai</h1>
+      <p class="subtitle">Ph.D. student at UCF &middot; Vision-language and generative models</p>
+      <nav class="links" aria-label="Contact and profiles">
+        <a href="mailto:kevin.zhai@ucf.edu">Email</a>
+        <a href="https://github.com/k-zhai">GitHub</a>
+        <a href="https://scholar.google.com/citations?user=ZJ2aewcAAAAJ&amp;hl=en">Google Scholar</a>
+        <a href="./resume.pdf">Resume (PDF)</a>
+      </nav>
     </header>
 
-    <section id="about">
-        <h2>About</h2>
-        <p>
-            I am a Ph.D. researcher in Computer Science at the <strong>University of Central Florida (Institute of Artificial Intelligence)</strong>, advised by <a href="https://www.crcv.ucf.edu/person/mubarak-shah/">Dr. Mubarak Shah</a>. 
-            My research focuses on <strong>inference-time scaling and alignment</strong> for foundation models. I specialize in developing training-free methods to extract higher reasoning performance and structural consistency from generative models, and I am currently applying these test-time compute methods to enforce physical and temporal consistency in <strong>generative world models</strong>.
-        </p>
-        <p>
-            Prior to my Ph.D., I worked as a Computer Engineer building high-fidelity physics simulations in Unreal Engine 4. I hold a B.Sc. in Computer Science, Physics, and Mathematics (Triple Major) from Vanderbilt University.
-        </p>
-    </section>
+    <main id="main">
+      <section id="about" aria-labelledby="about-heading">
+        <h2 id="about-heading">About</h2>
+        <p>I am a Ph.D. student in Computer Science at the <strong>University of Central Florida</strong>, advised by <a href="https://www.crcv.ucf.edu/person/mubarak-shah/">Dr. Mubarak Shah</a>. I work on vision-language models and diffusion/flow-based generation, with a focus on parallel generation, visual grounding, and inference-time alignment.</p>
+        <p>I was an Applied Scientist intern at <strong>Amazon</strong> in summer 2026. Before my Ph.D., I worked at DCS Corp on vehicle simulations in Unreal Engine 4. I hold a B.Sc. in Computer Science, Physics, and Mathematics from Vanderbilt University.</p>
+      </section>
 
-    <section id="research">
-        <h2>Selected Manuscripts</h2>
+      <section id="research" aria-labelledby="research-heading">
+        <h2 id="research-heading">Selected Publications &amp; Manuscripts</h2>
+        <p class="contribution-note">* Equal contribution.</p>
 
-        <div class="paper">
-            <span class="paper-title">CORE: Context-Robust Remasking for Diffusion Language Models</span>
-            <div class="authors"><strong>K. Zhai</strong>, S. Mollah, Z. Wang, M. Shah</div>
-            <div class="venue accepted">[ACCEPTED] ICML 2026</div>
-            <div class="paper-desc">
-                Demonstrated that existing diffusion language models suffer from context rigidity. Developed Context-Robust Remasking to identify and revise context-brittle tokens, boosting MBPP code generation by up to +9.2%.
-            </div>
-            <div class="links">
-                <a href="https://arxiv.org/pdf/2602.04096">[PDF]</a>
-                <a href="https://ucf-crcv.github.io/core/">[Project Page]</a>
-            </div>
-        </div>
-        
-        <div class="paper">
-            <span class="paper-title">Test-Time Scaling in Diffusion LLMs via Hidden Semi-Autoregressive Experts</span>
-            <div class="authors">J. Lee, H. Moon, <strong>K. Zhai</strong>, A.K. Chithanar, A.K. Sahu, S. Kar, C. Lee, S. Chakraborty, A.S. Bedi</div>
-            <div class="venue accepted">[ACCEPTED] ICLR 2026</div>
-            <div class="paper-desc">
-                Proposing a training-free inference scaling method (HEX) that outperforms fine-tuned baselines by leveraging hidden semi-autoregressive experts.
-            </div>
-            <div class="links">
-                <a href="https://arxiv.org/pdf/2510.05040">[PDF]</a>
-                <a href="https://junos-ai-org.github.io/Test-Time-Scaling/">[Project Page]</a>
-            </div>
-        </div>
+        <article class="paper" aria-labelledby="vilflow-title">
+          <h3 class="paper-title" id="vilflow-title">ViLFlow: Parallel Vision-Language Generation with Continuous Latent Flows</h3>
+          <p class="authors"><strong>Kevin Zhai*</strong>, Bian Sun*, Zhenyi Wang, Song Wang</p>
+          <p class="venue">Under review</p>
+          <p class="paper-desc">A vision-language flow model for generating responses in parallel while preserving dependencies between words. ViLFlow improves VQAv2 accuracy by 3.34 percentage points over the evaluated autoregressive baseline.</p>
+          <div class="links" aria-label="ViLFlow resources">
+            <a href="https://arxiv.org/abs/2611.24240">Paper</a>
+          </div>
+        </article>
 
-        <div class="paper">
-            <span class="paper-title">Mitigating Reward Hacking in Inference-Time Noise Optimization for Text-to-Image Diffusion Models</span>
-            <div class="authors"><strong>K. Zhai</strong>, U. Singh, A. Thatipelli, S. Chakraborty, A.K. Sahu, F. Huang, A.S. Bedi, M. Shah</div>
-            <div class="venue">Under Review</div>
-            <div class="paper-desc">
-                Identified that inference-time noise optimization fundamentally leads to reward hacking. Designed a training-free alignment algorithm utilizing score-based KL regularization to mitigate this vulnerability, achieving over 80% human preference win rates.
+        <article class="paper" aria-labelledby="visage-title">
+          <h3 class="paper-title" id="visage-title">Seeing to Ground: Visual Attention for Hallucination-Resilient MDLLMs (VISAGE)</h3>
+          <p class="authors">Vishal Narnaware*, Animesh Gupta*, <strong>Kevin Zhai</strong>, Zhenyi Wang, Mubarak Shah</p>
+          <p class="venue published">ECCV 2026</p>
+          <p class="paper-desc">A training-free method for reducing hallucinations through visually grounded decoding. VISAGE improves HallusionBench accuracy by 7.75% relative to the MMaDA baseline.</p>
+          <div class="links" aria-label="VISAGE resources">
+            <a href="https://arxiv.org/abs/2603.25711">Paper</a>
+            <a href="https://animesh-007.github.io/VISAGE-ECCV26/">Project</a>
+          </div>
+        </article>
+
+        <article class="paper" aria-labelledby="core-title">
+          <h3 class="paper-title" id="core-title">CORE: Context-Robust Remasking for Diffusion Language Models</h3>
+          <p class="authors"><strong>Kevin Zhai</strong>, Sabbir Mollah, Zhenyi Wang, Mubarak Shah</p>
+          <p class="venue published">ICML 2026</p>
+          <p class="paper-desc">A training-free method to revise unreliable tokens missed by confidence-based decoding. CORE raises LLaDA-8B-Base MBPP accuracy by up to 9.2 percentage points.</p>
+          <div class="links" aria-label="CORE resources">
+            <a href="https://arxiv.org/abs/2602.04096">Paper</a>
+            <a href="https://ucf-crcv.github.io/core/">Project</a>
+          </div>
+        </article>
+
+        <article class="paper" aria-labelledby="dystruct-title">
+          <h3 class="paper-title" id="dystruct-title">DyStruct: Dynamically Structured Diffusion Language Model Decoding via Bayesian Inference</h3>
+          <p class="authors">Bian Sun*, <strong>Kevin Zhai*</strong>, Mubarak Shah, Zhenyi Wang</p>
+          <p class="venue published">NeurIPS 2026</p>
+          <p class="paper-desc">A training-free method that lets diffusion LLMs grow and organize responses beyond fixed output lengths. DyStruct improves Dream-7B HumanEval pass@1 from 40.2% to 47.0%.</p>
+          <div class="links" aria-label="DyStruct resources">
+            <a href="https://arxiv.org/abs/2605.09820">Paper</a>
+            <a href="https://k-zhai.github.io/dystruct/">Project</a>
+          </div>
+        </article>
+
+        <article class="paper" aria-labelledby="satisdive-title">
+          <h3 class="paper-title" id="satisdive-title">Traversing the Satisfaction-Diversity Frontier in Text-to-Image Diffusion (SatisDive)</h3>
+          <p class="authors"><strong>Kevin Zhai</strong>, Siva Rajesh Kasa, Soumya Roy, Sumit Negi, Mubarak Shah</p>
+          <p class="venue">Under review</p>
+          <p class="paper-desc">A training-free method for diffusion and flow-matching models that gives users higher-reward images without sacrificing diversity. SatisDive improves the empirical reward-diversity Pareto frontier over FK steering on FLUX.1-dev and SANA-1.6B over their shared diversity ranges.</p>
+          <div class="links" aria-label="SatisDive resources">
+            <a href="https://arxiv.org/abs/2610.02372">Paper</a>
+            <a href="https://github.com/UCF-CRCV/SatisDive">Code</a>
+          </div>
+        </article>
+
+        <article class="paper" aria-labelledby="bids-title">
+          <h3 class="paper-title" id="bids-title">Controlling Image-Space Drift in Inference-Time Noise Optimization (BIDS)</h3>
+          <p class="authors"><strong>Kevin Zhai</strong>, Utsav Singh, et al.</p>
+          <p class="venue">Under review</p>
+          <p class="paper-desc">A training-free method for mitigating reward hacking in diffusion and flow-matching models by tractably constraining output distributions. BIDS achieves an 80.30% human preference win rate over DNO on SDv1.5.</p>
+        </article>
+
+        <details>
+          <summary>More papers</summary>
+          <article class="paper" aria-labelledby="hex-title">
+            <h3 class="paper-title" id="hex-title">Test-Time Scaling in Diffusion LLMs via Hidden Semi-Autoregressive Experts (HEX)</h3>
+            <p class="authors">Jihoon Lee, Hoyeon Moon, <strong>Kevin Zhai</strong>, Arun Kumar Chithanar, Anit Kumar Sahu, Soummya Kar, Chul Lee, Souradip Chakraborty, Amrit Singh Bedi</p>
+            <p class="venue published">ICLR 2026</p>
+            <p class="paper-desc">A training-free method for improving diffusion LLM reasoning by combining generation paths with different block schedules.</p>
+            <div class="links" aria-label="HEX resources">
+              <a href="https://arxiv.org/abs/2510.05040">Paper</a>
+              <a href="https://junos-ai-org.github.io/Test-Time-Scaling/">Project</a>
             </div>
-        </div>
+          </article>
+          <article class="paper" aria-labelledby="repair-title">
+            <h3 class="paper-title" id="repair-title">Repair-Aware Forgetting: An Iterative Approach to Unlearning in T2I Diffusion Models</h3>
+            <p class="authors">Soumik Ghosh, <strong>Kevin Zhai</strong>, Utsav Singh, Amrit Singh Bedi, Mubarak Shah</p>
+            <p class="venue published">WACV 2027 &middot; WVAQ Workshop</p>
+          </article>
+        </details>
+      </section>
 
-        <div class="paper">
-            <span class="paper-title">Consensus-to-Personal: Inference-Time Alignment for Text-to-Image Personalization</span>
-            <div class="authors"><strong>K. Zhai</strong>, U. Singh, S. Chakraborty, C. Rastogi, F. Huang, A.S. Bedi, M. Shah</div>
-            <div class="venue">Under Review</div>
-            <div class="paper-desc">
-                Addressed the inherent conflict between consensus alignment and user personalization. Architected a two-stage framework that delegates personalization to inference-time steering, achieving up to 85.31% win rates on personalized safety tasks.
-            </div>
-        </div>
+      <section id="experience" aria-labelledby="experience-heading">
+        <h2 id="experience-heading">Experience</h2>
+        <article class="job">
+          <div class="job-header">
+            <h3 class="job-title">Applied Scientist Intern</h3>
+            <p class="job-date">May 2026 &ndash; Aug 2026</p>
+          </div>
+          <p class="job-org">Amazon &middot; Seattle, WA</p>
+          <p class="job-desc">Developed SatisDive for inference-time image generation, improving the tradeoff between preference rewards and visual diversity.</p>
+        </article>
+        <article class="job">
+          <div class="job-header">
+            <h3 class="job-title">Graduate Research Assistant</h3>
+            <p class="job-date">Aug 2023 &ndash; Present</p>
+          </div>
+          <p class="job-org">University of Central Florida &middot; Orlando, FL</p>
+          <p class="job-desc">Research on vision-language models, parallel decoding, visual grounding, and inference-time alignment for diffusion and flow models.</p>
+        </article>
+        <article class="job">
+          <div class="job-header">
+            <h3 class="job-title">Computer Engineer</h3>
+            <p class="job-date">Jul 2021 &ndash; Jun 2023</p>
+          </div>
+          <p class="job-org">DCS Corp &middot; Alexandria, VA</p>
+          <p class="job-desc">Developed C++ algorithms to simulate human driving behavior and built Unreal Engine 4 environments for synthetic data generation and autonomy evaluation.</p>
+        </article>
+      </section>
 
-        <div class="paper">
-            <span class="paper-title">Repair-Aware Forgetting: An Iterative Approach to Unlearning in T2I Diffusion Models</span>
-            <div class="authors">S. Ghosh, <strong>K. Zhai</strong>, U. Singh, S. Chakraborty, A.S. Bedi, M. Shah</div>
-            <div class="venue">Under Review</div>
-        </div>
+      <section id="teaching" aria-labelledby="teaching-heading">
+        <h2 id="teaching-heading">Teaching</h2>
+        <article class="job">
+          <div class="job-header">
+            <h3 class="job-title">Graduate Teaching Assistant, Data Structures</h3>
+            <p class="job-date">Fall 2024 &ndash; Spring 2025</p>
+          </div>
+          <p class="job-org">University of Central Florida</p>
+          <p class="job-desc">Supported students in data structures and provided feedback on code quality.</p>
+        </article>
+      </section>
+    </main>
 
-    </section>
-
-    <section id="experience">
-        <h2>Experience</h2>
-
-        <div class="job">
-            <div class="job-header">
-                <span class="job-title">Graduate Research Assistant @ UCF (IAI)</span>
-                <span class="job-date">Aug 2023 – Present</span>
-            </div>
-            <div class="job-desc">
-                Researching inference-time algorithms for diffusion, safety/personalization in T2I models, and test-time scaling. Maintain experimental pipelines on SLURM-managed GPU clusters.
-            </div>
-        </div>
-
-        <div class="job">
-            <div class="job-header">
-                <span class="job-title">Computer Engineer @ DCS Corp</span>
-                <span class="job-date">Jul 2021 – Jun 2023</span>
-            </div>
-            <div class="job-desc">
-                Developed algorithms to mimic human driving behavior in ground-vehicle simulations and built testing environments in Unreal Engine 4.
-            </div>
-        </div>
-    </section>
-
-    <section id="teaching">
-        <h2>Teaching</h2>
-        <div class="job">
-            <div class="job-header">
-                <span class="job-title">Graduate Teaching Assistant, Data Structures @ UCF</span>
-                <span class="job-date">Fall 2024 – Spring 2025</span>
-            </div>
-            <div class="job-desc">
-                Contributed to a course pass rate increase to >80% through targeted support and code quality feedback.
-            </div>
-        </div>
-    </section>
-
-    <footer>
-        <p style="font-size: 0.8rem; color: #888;">&copy; 2026 Kevin Zhai</p>
-    </footer>
-
+    <footer><p>&copy; 2026 Kevin Zhai</p></footer>
+  </div>
 </body>
 </html>
